@@ -1,17 +1,9 @@
-# Local-only activation state and live credentials — never commit
-06_-private-activation/
-04_可运行成品/
-05_工具与源码/
-activation/
-activation_private/
-*.private.*
-*.pem
-*.key
+# 本仓库按作者要求完整公开 01–06 归档；以下规则只用于防止以后新增本地临时密钥或缓存。
 .env
 .env.*
-token.txt
-*secret*
-*credential*
+*.pem
+*.key
+secrets/
 
 # Local tooling and generated caches
 .vs/
