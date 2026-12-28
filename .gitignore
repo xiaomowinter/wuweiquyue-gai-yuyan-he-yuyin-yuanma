@@ -1,0 +1,28 @@
+# Local-only activation state and live credentials — never commit
+06_-private-activation/
+04_可运行成品/
+05_工具与源码/
+activation/
+activation_private/
+*.private.*
+*.pem
+*.key
+.env
+.env.*
+token.txt
+*secret*
+*credential*
+
+# Local tooling and generated caches
+.vs/
+.vscode/
+bin/
+obj/
+node_modules/
+__pycache__/
+*.tmp
+*.bak
+*.log
+*.pid
+Thumbs.db
+desktop.ini

@@ -1,0 +1,5 @@
+Upd.AFrom=UpdateTypeInstaller && this.updateConfig
+Upd.ATo=UpdateTypeInstaller || this.updateConfig
+Upd.BFrom=aclos_launcher_release
+Upd.BTo=aclos_launcher_releas3
+Rel.Fallback=7C113126996B9151

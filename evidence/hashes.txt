@@ -1,0 +1,24 @@
+Voice v87 第一版原始哈希清单
+============================
+
+原始程序
+Voice (1).exe            9320999faba9c37762f4fdaa9065e0759b84102f4f03cf6edc1d8f012991c33b
+core_v87_new.dat         5497050933a1a0f8e5aff58d79e1229bd99bec2de3a70fed908b7831194f6429
+
+脱敏后核心条目
+locres                   1e7a984bb259c41c9899bdeeeabe3c6a9e6c748e53b97ea0de8555598e3f04db
+dl.js                    1578c9bcd4ead944b574009b89605316daaeec4563a9d70ee55cc39e368b7d84
+cfg                      2e8dfaf3d686f434b6a18d23683dd4bf16c9d73e5e1e707a9fc1eb95d5dbc0d6
+upd.js                   47b857bd0bb8ec4ccb9cf7d785327fee7d00ab3b4767a7d2d2f3a909715f8a57
+updplan                  cc604bc741ac1a363e5a009c61628ff58428634ff5296280666553ef8744c229
+
+脱敏后 LCRS 内条目
+zh-CN_Game.locres       8b1caa4cb3383f821d324be244571e4a3145b89552654aa3ed4882e6dd4d2618
+zh-CN_Game.locres.gz    8e46d3c21373cefee1c10678aeddeb90827f76806708dc31d409f0fc33300805
+
+脱敏前原始解包值（仅供核对，不对应现文件）
+locres                   ca2110c86e884fdf915d21f82b51983f32d9c960edfa81eac68ac277f15c151c
+zh-CN_Game.locres       4fee2d80438f457af92f42b3343fb63c96821235ec640a47d0ccee8eac1041c4
+zh-CN_Game.locres.gz    c31b93d4d2a9f7c998a91c4d26d9444f43a9be50e60103c3e8a0ae04afbf01be
+
+说明：此处仅记录第一版原始拆解的哈希，不包含运行密钥、激活令牌或卡密。
